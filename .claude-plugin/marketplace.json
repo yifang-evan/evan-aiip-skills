@@ -1,0 +1,24 @@
+{
+  "name": "evan-aiip-skills",
+  "owner": {
+    "name": "一方Evan",
+    "email": "evansmilee@qq.com",
+    "url": "https://github.com/yifang-evan"
+  },
+  "metadata": {
+    "description": "一方Evan 的个人 IP 与内容创作 AI 技能合集",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ip-brief-self",
+      "description": "IP定位顾问：通过自然对话帮你找到自己的账号定位方向，输出七部分可落地定位报告",
+      "source": "./skills/ip-brief-self",
+      "category": "content",
+      "strict": false,
+      "skills": [
+        "./skills/ip-brief-self"
+      ]
+    }
+  ]
+}
